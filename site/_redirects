@@ -50,3 +50,8 @@
 /login /gazelle-circle/ 301
 /register /gazelle-circle/ 301
 /demo /gazelle-circle/ 301
+
+# Gazelle Circle pages are offline for now (temporary).
+/loyalty-cards-dubai /sme-solutions/ 302
+/loyalty-cards-dubai/ /sme-solutions/ 302
+/loyalty-cards-dubai/index.html /sme-solutions/ 302
