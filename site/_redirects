@@ -46,7 +46,7 @@
 /services/web-development.html /services/web-development/ 301
 /services/web-development/index.html /services/web-development/ 301
 
-# Gazelle Circle lives at gazellestudio.ae/gazelle-circle/; worker.js forwards the app paths below it.
-/login /gazelle-circle/login 302
-/register /gazelle-circle/register 302
-/demo /gazelle-circle/demo 302
+# The Gazelle Circle app is retired; old app links go to the Gazelle Circle service page (worker.js handles the app paths).
+/login /gazelle-circle/ 301
+/register /gazelle-circle/ 301
+/demo /gazelle-circle/ 301

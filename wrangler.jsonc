@@ -11,5 +11,6 @@
   "routes": [
     { "pattern": "gazellestudio.ae/*", "zone_name": "gazellestudio.ae" }
   ],
+  "preview_urls": true,
   "observability": { "enabled": true }
 }

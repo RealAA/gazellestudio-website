@@ -1,6 +1,6 @@
-// Serves the static site from ./site and forwards Gazelle Circle app paths to the Circle app on Netlify.
-// /gazelle-circle/ itself is a page of this website; everything below it (sign-in, dashboards, API) is the app.
-const CIRCLE = 'https://gazelle-circle.netlify.app';
+// Serves the static site from ./site. The Gazelle Circle app is retired: /gazelle-circle/ is the public service page,
+// old app pages (sign-in, dashboards, member cards) redirect to it, and old app APIs (including wallet updates) are gone.
+const SERVICE_PAGE = '/gazelle-circle/';
 
 export default {
   async fetch(request, env) {
@@ -8,8 +8,9 @@ export default {
     if (['/gazelle-circle', '/gazelle-circle/', '/gazelle-circle/index.html'].includes(url.pathname)) {
       return env.ASSETS.fetch(request);
     }
-    const forwarded = new Request(CIRCLE + url.pathname + url.search, request);
-    forwarded.headers.set('X-Forwarded-Host', url.host);
-    return fetch(forwarded, { redirect: 'manual' });
+    if (url.pathname.startsWith('/gazelle-circle/api/')) {
+      return new Response('Gazelle Circle has been retired.', { status: 410, headers: { 'Cache-Control': 'no-store' } });
+    }
+    return Response.redirect(new URL(SERVICE_PAGE, url.origin).href, 301);
   },
 };
