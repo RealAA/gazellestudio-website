@@ -41,7 +41,7 @@
   Content-Type: application/manifest+json
   Cache-Control: public, max-age=86400
 
-/assets/studio.0fcc46a1b2.css
+/assets/studio.6624da180d.css
   Cache-Control: public, max-age=31536000, immutable
 
 /assets/studio.4f2fbcb89f.js
