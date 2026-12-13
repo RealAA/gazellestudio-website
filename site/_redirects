@@ -8,6 +8,7 @@
 /about /studio/ 301
 /work.html /studio/ 301
 /work /studio/ 301
+/work/ /studio/ 301
 /contact.html /contact/ 301
 /contact/index.html /contact/ 301
 /privacy.html /privacy/ 301
@@ -22,17 +23,18 @@
 /clients/index.html /studio/ 301
 /clients /studio/ 301
 /clients/* /studio/ 301
-/services/gazelle-circle /gazelle-circle/ 301
-/services/gazelle-circle/ /gazelle-circle/ 301
-/services/gazelle-circle.html /gazelle-circle/ 301
-/services/gazelle-circle/index.html /gazelle-circle/ 301
-/gazelle-circle.html /gazelle-circle/ 301
-/gazelle-circle/index.html /gazelle-circle/ 301
-/gazellecircle /gazelle-circle/ 301
-/gazellecircle.html /gazelle-circle/ 301
-/circle /gazelle-circle/ 301
-/loyalty /gazelle-circle/ 301
-/membership /gazelle-circle/ 301
+# While Gazelle Circle is locked, its aliases go straight to SME Solutions (302). When it returns, point them at /gazelle-circle/ with 301 again.
+/gazelle-circle /sme-solutions/ 302
+/services/gazelle-circle /sme-solutions/ 302
+/services/gazelle-circle/ /sme-solutions/ 302
+/services/gazelle-circle.html /sme-solutions/ 302
+/services/gazelle-circle/index.html /sme-solutions/ 302
+/gazelle-circle.html /sme-solutions/ 302
+/gazellecircle /sme-solutions/ 302
+/gazellecircle.html /sme-solutions/ 302
+/circle /sme-solutions/ 302
+/loyalty /sme-solutions/ 302
+/membership /sme-solutions/ 302
 /services/content-production.html /services/content-production/ 301
 /services/content-production/index.html /services/content-production/ 301
 /services/lead-generation.html /services/lead-generation/ 301
@@ -47,9 +49,9 @@
 /services/web-development/index.html /services/web-development/ 301
 
 # The Gazelle Circle app is retired; old app links go to the Gazelle Circle service page (worker.js handles the app paths).
-/login /gazelle-circle/ 301
-/register /gazelle-circle/ 301
-/demo /gazelle-circle/ 301
+/login /sme-solutions/ 302
+/register /sme-solutions/ 302
+/demo /sme-solutions/ 302
 
 # Gazelle Circle pages are offline for now (temporary).
 /loyalty-cards-dubai /sme-solutions/ 302
