@@ -7,11 +7,7 @@
   Strict-Transport-Security: max-age=63072000; includeSubDomains
   Cross-Origin-Opener-Policy: same-origin
 
-/assets/cards/*
-  Cache-Control: public, max-age=604800
 
-/assets/clients/*
-  Cache-Control: public, max-age=604800
 
 /assets/fonts/*
   Cache-Control: public, max-age=604800
@@ -41,7 +37,7 @@
   Content-Type: application/manifest+json
   Cache-Control: public, max-age=86400
 
-/assets/studio.a3b534e1b9.css
+/assets/studio.b93b21f620.css
   Cache-Control: public, max-age=31536000, immutable
 
 /assets/studio.a6b2ab888e.js
@@ -49,3 +45,11 @@
 
 /thank-you/*
   X-Robots-Tag: noindex
+/*.avif
+  Cache-Control: public, max-age=604800
+/*.webp
+  Cache-Control: public, max-age=604800
+/*.jpg
+  Cache-Control: public, max-age=604800
+/assets/*.svg
+  Cache-Control: public, max-age=604800
